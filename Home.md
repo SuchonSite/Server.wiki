@@ -1,3 +1,3 @@
 Welcome to the Server wiki!
 
-* [Iteration1: Testing](../wiki/Iteration1:%20Testing)
+* [Iteration 1: Testing](../wiki/Service%20Site%20Iteration%201:%20Testing)
