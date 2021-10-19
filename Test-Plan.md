@@ -2,6 +2,8 @@
 
 ### Test Schedual
 
-### Entry/Exit criteria
+### Entry/Exit Criteria
+
+### Test Approach
 
 ### What is NOT tested
