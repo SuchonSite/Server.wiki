@@ -26,7 +26,7 @@ Testing activities for this iteration will focus on user story R1 and R2. Here a
 * Test param /people/by_date/{dd-mm-yyyy}
 * Test param /people/add_people
 
-#### 3. Test priority assignment
+#### 3. Test helper.js
 
 * Test age calculation function
 * Test priority assignment function
@@ -37,6 +37,7 @@ Testing activities for this iteration will focus on user story R1 and R2. Here a
    - user who is not a doctor or nurse and younger than 60 will be in priority level 3
 * Test update information function
    - after assign priority, JSON data suppose to have one more key which is priority level
+* Test data formation function
 
 ## Test Schedule
 
