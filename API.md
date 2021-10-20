@@ -76,8 +76,13 @@ Example response:
 
 | Field	| Type| Description   |
 |---|---|---|---|---|
-| _id |   |   |
 | date |   |   |
-| people |   |   |
-| people |   |   |
-| people |   |   |
+| reservation_id |   |   |
+| register_timestamp |   |   |
+| name |   |   |
+| surname |   |   |
+| birth_date |   |   |
+| citizen_id |   |   |
+| occupation |   |   |
+| address |   |   |
+| priority |   |   |
