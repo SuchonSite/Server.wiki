@@ -34,7 +34,7 @@ Example response:
 ```
 {
     "_id": "617042a299a86369e7ba81f5",
-    "date": "20-10-2021",
+    "date": "18-10-2021",
     "people": [
         {
             "reservation_id": 1,
@@ -46,28 +46,6 @@ Example response:
             "occupation": "string",
             "address": "string",
             "priority": "2"
-        },
-        {
-            "reservation_id": 2,
-            "register_timestamp": "2021-10-20T15:25:16.576000",
-            "name": "panida",
-            "surname": "ounnaitham",
-            "birth_date": "2000-11-02",
-            "citizen_id": "1129901628994",
-            "occupation": "student",
-            "address": "nonthaburi",
-            "priority": "2"
-        },
-        {
-            "reservation_id": 3,
-            "register_timestamp": "2021-10-20T15:25:16.576000",
-            "name": "panida",
-            "surname": "ounnaitham",
-            "birth_date": "2000-11-02",
-            "citizen_id": "1129901628994",
-            "occupation": "student",
-            "address": "nonthaburi",
-            "priority": "2"
         }
     ],
     "__v": 0
@@ -76,13 +54,13 @@ Example response:
 
 | Field	| Type| Description   |
 |---|---|---|
-| date |   |   |
-| reservation_id |   |   |
-| register_timestamp |   |   |
-| name |   |   |
-| surname |   |   |
-| birth_date |   |   |
-| citizen_id |   |   |
-| occupation |   |   |
-| address |   |   |
-| priority |   |   |
+| date | string |  date of vaccination data |
+| reservation_id | int  | A unique identifier for the reservation |
+| register_timestamp | string  | recipient registration timestamp |
+| name | string  | name of the recipient |
+| surname |  string | surname of the recipient |
+| birth_date | string  | birth date of the recipient |
+| citizen_id | string  | citizen id of the recipient |
+| occupation |  string | occupation of the recipient |
+| address | string  | living address of the recipient |
+| priority | string  | recipient's priority in queue |
