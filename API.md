@@ -4,7 +4,7 @@ documentation for Suchon's Site API
 **Contents**
 - [Overview](#1-overview)
 - [Resources]()
-    - [People information by date](#21-people-information-by-date)
+    - [Recipient](#21-recipient)
 
 # 1. Overview
 Suchon’s Site API is a JSON-based API. All requests are made to endpoints beginning:   
@@ -19,7 +19,8 @@ All requests must be secure, i.e. `https`, not `http`.
 # 2. Resource
 The API is RESTful and arranged around resources.    
 All requests must be made with an integration token. All requests must be made using `https`.
-### 2.1 people information by date
+
+## 2.1 Recipient
 **retrieve the information of peoples appointment by date**
 Return full list of people's information that have vaccination appointment in that day    
 
@@ -65,3 +66,8 @@ Where a Reservation object is:
 | occupation |  string | occupation of the recipient |
 | address | string  | living address of the recipient |
 | priority | string  | recipient's priority in queue |
+
+Possible errors:
+| Error code | Description |
+|---|---|
+|TBA|TBA|
