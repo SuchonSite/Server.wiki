@@ -28,7 +28,6 @@ Testing activities for this iteration will focus on user story R1 and R2. Here a
 
 #### 3. Test priority assignment
 
-* Test modify user information function
 * Test age calculation function
 * Test priority assignment function
    - user who is doctor and nurse will be in priority level 1
@@ -39,10 +38,21 @@ Testing activities for this iteration will focus on user story R1 and R2. Here a
 * Test update information function
    - after assign priority, JSON data suppose to have one more key which is priority level
 
-### Test Schedule
+## Test Schedule
 
-### Entry/Exit Criteria
+* Start date: Monday 11 OCT 2021
+* Finish date: Tuesday 14 OCT 2021
+
+## Entry/Exit Criteria
+
+* Entry Criteria - User story R1&R2 has successfully implemented
+* Exit Criteria  - Reach 100% structure and branch coverage for helper.js and all {number} mutants has been killed
 
 ### Test Approach
+
+* WhiteBox unit testing - JEST
+* BBD testing - Cucumber
+* Mutant testing - Aim to kill all 10 mutants
+* Structural testing - Aim to get 100% structure and branch coverage for helper.js
 
 ### What is NOT tested
