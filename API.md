@@ -27,10 +27,57 @@ The API endpoint exposes this list of people's information as a collection.
 A request to fetch a list of people's information looks like this:    
 
 ```
-GET https://suchonsite-server.herokuapp.com/people/get_people_by_date/{{date}}
+GET https://suchonsite-server.herokuapp.com/people/by_date/{{date}}
 ```
 
-Example request:
+Example response:
 ```
-ตัวอย่าง
+{
+    "_id": "617042a299a86369e7ba81f5",
+    "date": "20-10-2021",
+    "people": [
+        {
+            "reservation_id": 1,
+            "register_timestamp": "2021-10-20T15:19:56.609000",
+            "name": "Jean",
+            "surname": "string",
+            "birth_date": "2021-10-20",
+            "citizen_id": "1234567890123",
+            "occupation": "string",
+            "address": "string",
+            "priority": "2"
+        },
+        {
+            "reservation_id": 2,
+            "register_timestamp": "2021-10-20T15:25:16.576000",
+            "name": "panida",
+            "surname": "ounnaitham",
+            "birth_date": "2000-11-02",
+            "citizen_id": "1129901628994",
+            "occupation": "student",
+            "address": "nonthaburi",
+            "priority": "2"
+        },
+        {
+            "reservation_id": 3,
+            "register_timestamp": "2021-10-20T15:25:16.576000",
+            "name": "panida",
+            "surname": "ounnaitham",
+            "birth_date": "2000-11-02",
+            "citizen_id": "1129901628994",
+            "occupation": "student",
+            "address": "nonthaburi",
+            "priority": "2"
+        }
+    ],
+    "__v": 0
+}
 ```
+
+| Field	| Type| Description   |
+|---|---|---|---|---|
+| _id |   |   |
+| date |   |   |
+| people |   |   |
+| people |   |   |
+| people |   |   |
