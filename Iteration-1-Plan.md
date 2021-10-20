@@ -4,7 +4,7 @@ In the first iteration, our goal is to retrieve site's booking data or retrieve 
 After we retrieved, Suchon's Site can also prioritize the queue in order to vaccinate more importanr people. 
 
 
-## Itereation Features                   
+## Iteration Features                   
 * Suchon's Site GET booking data from the Government.                        
 * Suchon's Site arrange the priority of the queue.
   
