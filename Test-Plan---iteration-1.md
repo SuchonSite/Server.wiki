@@ -2,8 +2,12 @@
 
 Testing activities for this iteration will focus on user story R1 and R2. Here are some information about these user stories.
 
-<img width="592" alt="1" src="https://user-images.githubusercontent.com/59832457/138052439-2f70a3e1-ed81-4b0e-b5c4-49b3396633a2.png">
+<img width="592" alt="1" width="30" height="60" src="https://user-images.githubusercontent.com/59832457/138052439-2f70a3e1-ed81-4b0e-b5c4-49b3396633a2.png">
 <img width="592" alt="2" src="https://user-images.githubusercontent.com/59832457/138052452-17011f09-2795-4229-81f9-528b32e90ed6.png">
+
+### What to test
+
+
 
 ### Test Schedule
 
