@@ -20,17 +20,6 @@ Testing activities for this iteration will focus on user story R1 and R2. Here a
    - Registration TimeStamp
    - ReservationID
 
-* Test whether or not, information provided by GOV are in the right format and type
-
-   - ReservationID: integer
-   - name: string
-   - surname: string
-   - birthdate: date
-   - citizenID: string
-   - occupation: string
-   - address: string
-   - register_timestamp: datetime
-
 #### 2. Test end-point for fetching data from internal database
 
 * Test param /people/all
