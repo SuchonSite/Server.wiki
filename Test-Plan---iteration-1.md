@@ -41,11 +41,11 @@ Testing activities for this iteration will focus on user story R1 and R2. Here a
 ## Test Schedule
 
 * Start date: Monday 11 OCT 2021
-* Finish date: Tuesday 14 OCT 2021
+* Finish date: Thursday 14 OCT 2021
 
 ## Entry/Exit Criteria
 
-* Entry Criteria - User story R1&R2 has successfully implemented
+* Entry Criteria - User story R1&R2 has successfully implemented and has been approved to merge to main branch
 * Exit Criteria  - Reach 100% structure and branch coverage for helper.js and all {number} mutants has been killed
 
 ### Test Approach
@@ -56,3 +56,5 @@ Testing activities for this iteration will focus on user story R1 and R2. Here a
 * Structural testing - Aim to get 100% structure and branch coverage for helper.js
 
 ### What is NOT tested
+
+TBA
