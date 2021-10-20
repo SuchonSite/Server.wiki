@@ -31,14 +31,14 @@ Testing activities for this iteration will focus on user story R1 and R2. Here a
    - address: string
    - register_timestamp: datetime
 
-#### 2. Test fetching database param(internal database)
+#### 2. Test end-point for fetching data from internal database
 
 * Test param /people/get_people
 * Test param /people/get_people_by_date/{dd-mm-yyyy}
 
 #### 2. Test priority assignment
 
-* Test age calculation function(param: BirthDate)
+* Test age calculation function
 * Test priority assignment function
    - user who is doctor and nurse will be in priority level 1
    - user who older that 60 will be in priority level 2
