@@ -10,5 +10,5 @@ TBA
   * [Task Board](https://github.com/SuchonSite/Server/projects/1)
   * [[TESTING for Iteration 1]]
 * [[Iteration 2 Plan]]    
-  * [Task Board](https://github.com/SuchonSite/Server/projects/2)
+  * [Task Board](https://github.com/SuchonSite/Server/projects/3)
   * [[TESTING for Iteration 2]]
