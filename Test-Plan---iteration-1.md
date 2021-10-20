@@ -31,12 +31,12 @@ Testing activities for this iteration will focus on user story R1 and R2. Here a
    - address: string
    - register_timestamp: datetime
 
-### 2. Test end-point for fetching data from internal database
+#### 2. Test end-point for fetching data from internal database
 
 * Test param /people/get_people
 * Test param /people/get_people_by_date/{dd-mm-yyyy}
 
-### 3. Test priority assignment
+#### 3. Test priority assignment
 
 * Test age calculation function
 * Test priority assignment function
