@@ -41,7 +41,6 @@ Testing activities for this iteration will focus on user story R1 and R2. Here a
 
 * Test param /people/all
 * Test param /people/by_date/{dd-mm-yyyy}
-* Test param /people/add_people
 
 #### 3. Test helper.js
 
