@@ -5,6 +5,23 @@ Testing activities for this iteration will focus on user story R1 and R2. Here a
 <img alt="1" width="425" height="350" src="https://user-images.githubusercontent.com/59832457/138052439-2f70a3e1-ed81-4b0e-b5c4-49b3396633a2.png">
 <img width="425" height="350" alt="2" src="https://user-images.githubusercontent.com/59832457/138052452-17011f09-2795-4229-81f9-528b32e90ed6.png">
 
+## Test Schedule
+
+* Start date: Monday 11 OCT 2021
+* Finish date: Thursday 14 OCT 2021
+
+## Entry/Exit Criteria
+
+* Entry Criteria - User story R1&R2 have successful implemented and have been approved to merge to main branch
+* Exit Criteria  - Reach 100% structure and branch coverage for helper.js and all {number} mutants have been killed
+
+## Resources
+
+* JEST(testing framework)
+* Junit(testing framework)
+* Cucumber
+* Postman
+
 ## What to test
 
 #### 1. Test end-point that provided by GOV
@@ -38,16 +55,6 @@ Testing activities for this iteration will focus on user story R1 and R2. Here a
 * Test update information function
    - after assign priority, JSON data suppose to have one more key which is priority level
 * Test data formation function
-
-## Test Schedule
-
-* Start date: Monday 11 OCT 2021
-* Finish date: Thursday 14 OCT 2021
-
-## Entry/Exit Criteria
-
-* Entry Criteria - User story R1&R2 have successful implemented and have been approved to merge to main branch
-* Exit Criteria  - Reach 100% structure and branch coverage for helper.js and all {number} mutants have been killed
 
 ### Test Approach
 
