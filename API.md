@@ -75,7 +75,7 @@ Example response:
 ```
 
 | Field	| Type| Description   |
-|---|---|---|---|---|
+|---|---|---|
 | date |   |   |
 | reservation_id |   |   |
 | register_timestamp |   |   |
