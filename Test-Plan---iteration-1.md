@@ -45,8 +45,8 @@ Testing activities for this iteration will focus on user story R1 and R2. Here a
 
 ## Entry/Exit Criteria
 
-* Entry Criteria - User story R1&R2 has successfully implemented and has been approved to merge to main branch
-* Exit Criteria  - Reach 100% structure and branch coverage for helper.js and all {number} mutants has been killed
+* Entry Criteria - User story R1&R2 have successful implemented and have been approved to merge to main branch
+* Exit Criteria  - Reach 100% structure and branch coverage for helper.js and all {number} mutants have been killed
 
 ### Test Approach
 
@@ -57,4 +57,4 @@ Testing activities for this iteration will focus on user story R1 and R2. Here a
 
 ### What is NOT tested
 
-TBA
+We're not going to test the end-point that provided by GOV, because we assume that GOV team have already test it. Moreover, We also not test other user stories that are beyond user story R1 and R2
