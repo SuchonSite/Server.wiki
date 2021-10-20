@@ -1,7 +1,7 @@
 # Suchon's Site(Vaccine provider) Documentation
 
 * [Project Requirement](https://docs.google.com/document/d/15mJUWDTodgeH3xAa-sm5pXQ5PwcVSdjU-OOOIoB69EA/edit?usp=sharing)
-* [API](API%20Documentation)                 
+* [[API]]                
 
 ## Iterations Plan
 
