@@ -7,8 +7,12 @@ documentation for Suchon's Site API
     - [People information by date](#21-people-information-by-date)
 
 # 1. Overview
-Suchon’s Site API is a JSON-based API. All requests are made to endpoints beginning:    
-`https://suchonsite-server.herokuapp.com/`    
+Suchon’s Site API is a JSON-based API. All requests are made to endpoints beginning:   
+ 
+
+```
+https://suchonsite-server.herokuapp.com/
+```    
 
 All requests must be secure, i.e. `https`, not `http`.
 
@@ -21,4 +25,12 @@ Return full list of people's information that have vaccination appointment in th
 
 The API endpoint exposes this list of people's information as a collection.   
 A request to fetch a list of people's information looks like this:    
-`GET https://suchonsite-server.herokuapp.com/people/get_people_by_date/{{date}}`
+
+```
+GET https://suchonsite-server.herokuapp.com/people/get_people_by_date/{{date}}
+```
+
+Example request:
+```
+ตัวอย่าง
+```
