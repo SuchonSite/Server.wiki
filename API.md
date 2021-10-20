@@ -52,6 +52,7 @@ Example response:
 }
 ```
 
+Where a Reservation object is:
 | Field	| Type| Description   |
 |---|---|---|
 | date | string |  date of vaccination data |
