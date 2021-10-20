@@ -28,6 +28,7 @@ Testing activities for this iteration will focus on user story R1 and R2. Here a
 
 #### 3. Test priority assignment
 
+* Test modify user information function
 * Test age calculation function
 * Test priority assignment function
    - user who is doctor and nurse will be in priority level 1
