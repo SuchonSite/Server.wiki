@@ -8,7 +8,7 @@
 |6|calulate user's age with date 01 (have zero in front)|Calculate the age from the date of the person which date is in abnormal format (calculate in the year 2021)|The function should calculate the age correctly and return 21|Same as expected result|:heavy_check_mark:|
 |7|calulate user's age of user who was born in 'July'|Calculate the age from the date of the person which month is in the wrong format (calculate in the year 2021)|The function must throw an error message 'you are using wrong date format'|The function did not throw an error message|:x:|
 |8|calulate user's age with empty string|Calculate the age from the date of the person which date is empty (calculate in the year 2021)|The function must throw an error message 'you are using wrong date format'|The function did not throw an error message|:x:|
-|9|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+|9|calulate user's age with format yyyy-mm-dd|Calculate the age from the date of the person which date is in a different format (calculate in the year 2021)|The function must throw an error message 'you are using wrong date format'|The function did not throw an error message|:x:|
 |10|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |11|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |12|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
