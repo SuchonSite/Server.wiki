@@ -31,9 +31,9 @@
 |29|check user order|Check that each element in the list are in order|Array with the 2 JSON objects which each object is in order|Same as expected result|:heavy_check_mark:|
 |30|set priority for normal young user|Set the priority for the ```normal_young_user```(non-doctor or nurse) appropriately| The ```normal_young_user``` should be prioritized in level 3|Same as expected result|:heavy_check_mark:|
 |31|set priority for normal old user|Set the priority for the ```normal_old_user```(older than 60 and non-doctor or nurse) appropriately|The ```normal_old_user``` should be prioritized in level 2|Same as expected result|:heavy_check_mark:|
-|32|set priority for young Nurse (Nurse with caps 'N')|Set the priority for the ```young_Nurse``` appropriately|The function must set the priority of Nurse to be 1|The priority of ```young_Nurse``` is 3|:x:|
-|33|set priority for young nurse|Set the priority for the ```young_nurse``` appropriately|The function must set the priority of nurse to be 1|Same as expected result|:heavy_check_mark:|
-|34|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+|32|set priority for young Nurse (Nurse with caps 'N')|Set the priority for the ```young_Nurse``` appropriately|The function must set the priority of ```young_Nurse``` to be 1|The priority of ```young_Nurse``` is 3|:x:|
+|33|set priority for young nurse|Set the priority for the ```young_nurse``` appropriately|The function must set the priority of ```young_nurse``` to be 1|Same as expected result|:heavy_check_mark:|
+|34|set priority for young Doctor(Doctor with 'D')|:-------------:|:-------------:|:-------------:|:-------------:|
 |35|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |36|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |37|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
