@@ -23,8 +23,8 @@
 |21|check JSON has valid surname format|Check when we generate the JSON object from the ``` normal_young_user``` have the correct ``` valid surname``` format|The JSON object as the output which contains correctly ``` valid surname``` format and has the value 'Miller'|Same as expected result|:heavy_check_mark:|
 |22|check JSON has valid date format|Check when we generate the JSON object from the ``` normal_young_user``` have the correct ``` date``` format|The JSON object as the output which contains correctly ``` date``` format and has the value '20-10-2000'|The JSON object['date'] is '2000-10-20' which is wrong format|:x:|
 |23|check JSON has valid id format|Check when we generate the JSON object from the ``` normal_young_user``` have the correct ``` id``` format|The JSON object as the output which contains correctly ``` id``` format and has the value '1234567890123'|Same as expected result|:heavy_check_mark:|
-|24|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-|25|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+|24|check JSON has valid occupation format|Check when we generate the JSON object from the ``` normal_young_user``` have the correct ``` occupation``` format|The JSON object as the output which contains correctly ``` occupation``` format and has the value 'Teacher'|Same as expected result|:heavy_check_mark:|
+|25|check JSON has valid address format|Check when we generate the JSON object from the ``` normal_young_user``` have the correct ``` address``` format|The JSON object as the output which contains correctly ``` address``` format and has the value 'Kasetsart University'|Same as expected result|:heavy_check_mark:|
 |26|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |27|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |28|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
