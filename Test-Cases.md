@@ -12,7 +12,7 @@
 |10|calulate user's age of user who was born on day 0|Calculate the age from the date of the person which date is 0 (calculate in the year 2021)|The function must throw an error message 'you are using invalid date'|The function did not throw an error message|:x:|
 |11|calulate user's age of user who was born on day -1|Calculate the age from the date of the person which date is negative value (calculate in the year 2021)|The function must throw an error message 'you are using invalid date'|The function did not throw an error message|:x:|
 |12|calulate user's age with no '-' format|Calculate the age from the date of the person which dates not include '-' in the format (calculate in the year 2021)|The function must throw an error message 'you are using wrong date format'|The function did not throw an error message|:x:|
-|13|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+|13|calulate user's age with '/' format|Calculate the age from the date of the person which dates not include '/' in the format (calculate in the year 2021)|The function must throw an error message 'you are using wrong date format'|The function did not throw an error message|:x:|
 |14|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |15|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |16|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
