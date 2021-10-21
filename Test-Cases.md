@@ -16,8 +16,8 @@
 |14|calulate user's age with invalid month|Calculate the age from the date of the person which month is invalid (calculate in the year 2021)|The function must throw an error message 'you are using invalid date'|The function did not throw an error message|:x:|
 |15|calulate user's age with invalid date|Calculate the age from the date of the person which date is invalid (calculate in the year 2021)|The function must throw an error message 'you are using invalid date'|The function did not throw an error message|:x:|
 |16|check JSON have correct key&value|The convertGovJson should generate JSON data from the given array correctly|A JSON object which contains information from GOV array.|We got JSON object which contains wrong date format|:x:|
-|17|check JSON have all require field(eventhough value is undefine)|Despite the GOV sending some incorrect data in an array, we still get the JSON object which contains all the important keys|A JSON object which contains all keys.|The JSON object did not contain the ```reservation_id``` key.|:x:|
-|18|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+|17|check JSON have all require field(eventhough value is undefine)|Despite the GOV sending some incorrect data in an array, we still get the JSON object which contains all the important keys|A JSON object which contains all keys.|The JSON object does not contain the ```reservation_id``` key.|:x:|
+|18|check JSON has valid reservation_id format|Creating the JSON object from the normal_young_user which contain all JSON keys required|The JSON object as the output which contains correctly ```reservation_id``` format|Same as expected|:heavy_check_mark:|
 |19|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |20|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |21|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
