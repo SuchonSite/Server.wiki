@@ -29,7 +29,7 @@
 |27|check modify invalid date format|Modifying the date with format "01234-12233-200000000" to accepted format|The date with format "200000000/12233/01234"|Same as expected result|:heavy_check_mark:|
 |28|check number of element in list|Check the number of elements in the list of people|We should count the number of elements as 2|Same as expected result|:heavy_check_mark:|
 |29|check user order|Check that each element in the list are in order|Array with the 2 JSON objects which each object is in order|Same as expected result|:heavy_check_mark:|
-|30|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+|30|set priority for normal young user|Set the priority that suite for the ```normal young user```| The ```normal young user``` should be prioritized in level 3|Same as expected result|:heavy_check_mark:|
 |31|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |32|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |33|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
