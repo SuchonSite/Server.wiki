@@ -21,7 +21,7 @@
 |19|check JSON has valid timestamp format|Check when we generate the JSON object from the ``` normal_young_user``` have the correct ``` timestamp``` format|The JSON object as the output which contains correctly ``` timestamp``` format and has value 2021-10-20T15:19:56.609000|Same as expected result|:heavy_check_mark:|
 |20|check JSON has valid name format|Check when we generate the JSON object from the ``` normal_young_user``` have the correct ``` valid name``` format|The JSON object as the output which contains correctly ``` valid name``` format and has the value 'Joel'|Same as expected result|:heavy_check_mark:|
 |21|check JSON has valid surname format|Check when we generate the JSON object from the ``` normal_young_user``` have the correct ``` valid surname``` format|The JSON object as the output which contains correctly ``` valid surname``` format and has the value 'Miller'|Same as expected result|:heavy_check_mark:|
-|22|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+|22|check JSON has valid date format|Check when we generate the JSON object from the ``` normal_young_user``` have the correct ``` date``` format|The JSON object as the output which contains correctly ``` date``` format and has the value '20-10-2000'|The JSON object['date'] is '200-10-20' which is wrong format|:x:|
 |23|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |24|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |25|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
