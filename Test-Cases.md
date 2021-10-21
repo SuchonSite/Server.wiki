@@ -5,7 +5,7 @@
 |3|calulate user's age of user who was born today on year 2000|Calculate the age from the date of the person which dates passed for 1 year (calculate in the year 2021)|The function should calculate the age correctly and return 21|Same as expected result|:heavy_check_mark:|
 |4|calulate user's age of user who was born on 1 Jan this year|Calculate the age from the date of the person which dates not passed for 1 year yet (calculate in the year 2021)|The function should calculate the age correctly and return 0|Same as expected result|:heavy_check_mark:|
 |5|calulate user's age of user who was born in the future|Calculate the age from the date of the person which dates is the future dates (calculate in the year 2021)|The function must throw an error message 'you are using invalid date'|The function did not throw an error |:x:|
-|6|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+|6|calulate user's age with date 01 (have zero in front)|Calculate the age from the date of the person which date is in abnormal format(calculate in the year 2021)|The function should calculate the age correctly and return 21|Same as expected result|:heavy_check_mark:|
 |7|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |8|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |9|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
