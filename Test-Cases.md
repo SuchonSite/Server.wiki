@@ -31,12 +31,12 @@
 |29|check user order|Check that each element in the list are in order|Array with the 2 JSON objects which each object is in order|Same as expected result|:heavy_check_mark:|
 |30|set priority for normal young user|Set the priority for the ```normal_young_user```(non-doctor or nurse) appropriately| The ```normal_young_user``` should be prioritized in level 3|Same as expected result|:heavy_check_mark:|
 |31|set priority for normal old user|Set the priority for the ```normal_old_user```(older than 60 and non-doctor or nurse) appropriately|The ```normal_old_user``` should be prioritized in level 2|Same as expected result|:heavy_check_mark:|
-|32|set priority for young Nurse (Nurse with caps 'N')|Set the priority for the ```young_Nurse``` appropriately|The function must set the priority of ```young_Nurse``` to be 1|The priority of ```young_Nurse``` is 3|:x:|
-|33|set priority for young nurse|Set the priority for the ```young_nurse``` appropriately|The function must set the priority of ```young_nurse``` to be 1|Same as expected result|:heavy_check_mark:|
-|34|set priority for young Doctor(Doctor with 'D')|Set the priority for the ```young_Doctor``` appropriately|The function must set the priority of ```young_Doctor``` to be 1|The priority of ```young_Doctor``` is 3|:x:|
-|35| set priority for young doctor|Set the priority for the ```young_doctor``` appropriately|The function must set the priority of ```young_doctor``` to be 1|Same as expected result|:heavy_check_mark:|
+|32|set priority for young Nurse (Nurse with caps 'N')|Set the priority for the ```young_Nurse``` appropriately|The setPriorityPerson function must set the priority of ```young_Nurse``` to be 1|The priority of ```young_Nurse``` is 3|:x:|
+|33|set priority for young nurse|Set the priority for the ```young_nurse``` appropriately|The setPriorityPerson function must set the priority of ```young_nurse``` to be 1|Same as expected result|:heavy_check_mark:|
+|34|set priority for young Doctor(Doctor with 'D')|Set the priority for the ```young_Doctor``` appropriately|The setPriorityPerson function must set the priority of ```young_Doctor``` to be 1|The priority of ```young_Doctor``` is 3|:x:|
+|35| set priority for young doctor|Set the priority for the ```young_doctor``` appropriately|The setPriorityPerson function must set the priority of ```young_doctor``` to be 1|Same as expected result|:heavy_check_mark:|
 |36|set priority for old doctor|Set the priority for the ```old_doctor```(older than 60) appropriately|The ```old_doctor``` should be prioritized in level 1|Same as expected result|:heavy_check_mark:|
 |37|set priority for old nurse|Set the priority for the ```old_nurse```(older than 60) appropriately|The ```old_nurse``` should be prioritized in level 1|Same as expected result|:heavy_check_mark:|
-|38|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-|39|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-|40|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+|38|set priority for exact 60 user|Set the priority of the ```normal_user``` who exact 60 years old|The ```normal_user``` who exact 60 years old must be prioritized in level 3|The setPriorityPerson function set priority for these people as level 2|:x:|
+|39|set priority for exact 61 user|Set the priority of the ```normal_user``` who exact 61 years old|The ```normal_user``` who exact 61 years old must be prioritized in level 2|Same as expected result|:heavy_check_mark:|
+|40|set priority for exact 59 user|Set the priority of the ```normal_user``` who exact 59 years old|The ```normal_user``` who exact 59 years old must be prioritized in level 3|Same as expected result|:heavy_check_mark:|
