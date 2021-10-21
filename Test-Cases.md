@@ -27,8 +27,8 @@
 |25|check JSON has valid address format|Check when we generate the JSON object from the ``` normal_young_user``` have the correct ``` address``` format|The JSON object as the output which contains correctly ``` address``` format and has the value "Kasetsart University"|Same as expected result|:heavy_check_mark:|
 |26|check modify normal date format|Modifying the date format to replace '/' instead '-'|The new format date from "10-20-2000" to "2000/20/10"|Same as expected result|:heavy_check_mark:|
 |27|check modify invalid date format|Modifying the date with format "01234-12233-200000000" to accepted format|The date with format "200000000/12233/01234"|Same as expected result|:heavy_check_mark:|
-|28|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
-|29|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+|28|check number of element in list|Check the number of elements in the list of people|We should count the number of elements as 2|Same as expected result|:heavy_check_mark:|
+|29|check user order|Check that each element in the list are in order|Array with the 2 JSON objects which each object is in order|Same as expected result|:heavy_check_mark:|
 |30|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |31|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 |32|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
