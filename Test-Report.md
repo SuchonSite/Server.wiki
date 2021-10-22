@@ -1,4 +1,4 @@
-### Total Test Cases - 37 test cases
+### (Fixed)Total Test Cases - 37 test cases
 
 * #### Test Pass - 36
 * #### Test Fail - 1
