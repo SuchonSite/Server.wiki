@@ -6,7 +6,6 @@
 * Unit testing with JEST - see more detail in ```src/test/helper.test.js```
 * BBD with Cucumber - here is an example of Gherkin code
 ```
-
 Feature: Priority
 
 Scenario: Assign priority to each user
