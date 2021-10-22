@@ -16,6 +16,11 @@ Then user have been assigned to priority level 3
 ```
 see more ```priority.feature``` and ``` steps.js``` both file are in ```features```
 
+## Run test
+
+* JEST - ```yarn test```
+* Cucumber - ```npx cucumber-js```
+
 ## Test Information
 
 * [Test Plan](Test%20Plan%20for%20iteration%201)
