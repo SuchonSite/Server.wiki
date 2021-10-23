@@ -1,6 +1,6 @@
 ## Total 37 test cases (updated 24 Oct)
-* Pass 36
-* Fail 1
+* Pass 37
+* Fail 0
 
 ## Test Approach
 * Unit testing with JEST - see more detail in ```src/test/helper.test.js```
