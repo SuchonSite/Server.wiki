@@ -68,11 +68,6 @@ Where a Reservation object is:
 | address | string  | living address of the recipient |
 | priority | string  | recipient's priority in queue |
 
-Possible errors:
-| Error code | Description |
-|---|---|
-|TBA|TBA|
-
 ----
 
 **retrieve the information of peoples appointment by date**
@@ -120,8 +115,3 @@ Where a Reservation object is:
 | occupation |  string | occupation of the recipient |
 | address | string  | living address of the recipient |
 | priority | string  | recipient's priority in queue |
-
-Possible errors:
-| Error code | Description |
-|---|---|
-|TBA|TBA|
