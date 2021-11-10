@@ -1,7 +1,7 @@
 ### (Fixed)Total Test Cases - 37 test cases
 
-* #### Test Pass - 36
-* #### Test Fail - 1
+* #### Test Pass - 37
+* #### Test Fail - 0
 
 ### Code Coverage report
 
