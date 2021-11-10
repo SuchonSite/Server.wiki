@@ -59,7 +59,6 @@ Testing activities for this iteration will focus on user story R1 and R2. Here a
 
 * WhiteBox unit testing - JEST
 * BBD testing - Cucumber
-* Mutant testing - Aim to kill all 10 mutants
 * Structural testing - Aim to get 100% structure and branch coverage for helper.js
 
 ### What is NOT tested
