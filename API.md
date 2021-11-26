@@ -1,5 +1,5 @@
 # Suchon's Site API documentation
-documentation for Suchon's Site API
+documentation for Suchon's Site API is here https://suchonsite-server.herokuapp.com/api-docs/
 
 **Contents**
 - [Overview](#1-overview)
